@@ -1,0 +1,12 @@
+{
+  "task": "nuc_ins",
+  "ensemble_dice": 0.805910397643127,
+  "pixel_auroc": 0.9921601738996808,
+  "error_rate_top5pct": 0.07363,
+  "error_rate_other95pct": 6.578947368421052e-05,
+  "spearman_image": -0.28790879087908783,
+  "p_image": 0.0036765310226990855,
+  "spearman_cell": -0.5871227122712271,
+  "p_cell": 1.3606000596094977e-10,
+  "mean_per_image_dice": 0.7947396550074123
+}

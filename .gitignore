@@ -1,0 +1,11 @@
+# data and models
+data/
+*.pth
+*.pt
+*.npy
+runs/
+
+# logs and system files
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

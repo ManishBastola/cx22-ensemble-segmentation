@@ -1,0 +1,12 @@
+{
+  "task": "cyto_ins",
+  "ensemble_dice": 0.9538531442854747,
+  "pixel_auroc": 0.9568224416213544,
+  "error_rate_top5pct": 0.25236,
+  "error_rate_other95pct": 0.009097894736842105,
+  "spearman_image": -0.3488268826882688,
+  "p_image": 0.0003753734622601432,
+  "spearman_cell": -0.5676087608760875,
+  "p_cell": 7.363345713115226e-10,
+  "mean_per_image_dice": 0.9505329669466559
+}
